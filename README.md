@@ -163,4 +163,4 @@ minigrid-rl-labyrinth/
 
 ## License
 
-Academic project, released under the MIT License.
+Released under the [MIT License](LICENSE).
